@@ -7,6 +7,8 @@ _Link: <https://github.com/AstroStan/CAD/tree/main/FreeCAD%20Projects/Projects/A
 ## Data
 ### Dimensions
 ![](https://github.com/AstroStan/CAD/blob/main/FreeCAD%20Projects/Projects/Airfoil%20study%20-%20NACA%202412/Cessna%20172%20Data.png)
+![](https://github.com/AstroStan/CAD/blob/main/FreeCAD%20Projects/Projects/Airfoil%20study%20-%20NACA%202412/Cessna%20172%20Details.png)
+_From [Cessna 172 Skyhawk Aircraft](https://www.dimensions.com/element/cessna-172-skyhawk-aircraft)_
 ```
-To begin simply,
+To begin simply, I will only use the f
 ```

@@ -13,3 +13,4 @@
 
 ### Training list
 1. [Initiation to SolidWorks CAD - Pressure Plate](https://github.com/AstroStan/CAD/wiki/Initiation-to-SolidWorks-CAD-%E2%80%90-Pressure-Plate)
+2. [SolidWorks Tutorials - AutoCAD (flange12CHole)](https://github.com/AstroStan/CAD/wiki/SolidWorks-Tutorials-%E2%80%90-AutoCAD-(flange12CHole))

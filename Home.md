@@ -2,7 +2,7 @@
 
 ## FreeCAD
 ### Projects list
-1. [Cessna 172 Wing CFD](https://github.com/AstroStan/CAD/wiki/%231-%7C-Cessna-172-Airfoil-CFD)
+1. [Cessna 172 Wing CFD](https://github.com/AstroStan/CAD/wiki/Cessna-172-Wing-CFD)
 
 ### Training list
 

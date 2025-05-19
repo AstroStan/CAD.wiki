@@ -1,5 +1,3 @@
-# CFD study of a Cessna 172 Airfoil (wing)
-
 _Link: <https://github.com/AstroStan/CAD/tree/main/FreeCAD/Projects/Cessna%20172>_
 
 ***

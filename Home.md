@@ -12,3 +12,4 @@
 ### Projects list
 
 ### Training list
+1. [Initiation to SolidWorks CAD - Pressure Plate]()

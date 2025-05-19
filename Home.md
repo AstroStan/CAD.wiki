@@ -10,6 +10,7 @@
 
 ## SolidWorks
 ### Projects list
+# A380 landing gear bogie beam
 
 ### Training list
 1. [Initiation to SolidWorks CAD - Pressure Plate](https://github.com/AstroStan/CAD/wiki/Initiation-to-SolidWorks-CAD-%E2%80%90-Pressure-Plate)
